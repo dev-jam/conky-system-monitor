@@ -61,7 +61,7 @@ when `luac` is installed.
 
 * Debian: `devjam-conky-system-monitor` in the apt repository
   <https://dev-jam.github.io/debian/>. Its packaging lives in
-  <https://github.com/dev-jam/debian-packages/tree/main/devjam-conky-system-monitor>.
+  <https://github.com/dev-jam/debian-devjam-sources/tree/main/devjam-conky-system-monitor>.
 
 ## License
 
